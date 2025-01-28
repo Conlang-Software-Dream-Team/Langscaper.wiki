@@ -13,4 +13,10 @@ The properties of a phonem are :
 * Supra-segmental (ex: SupraSegmental.LONG)
 * Tone (ex : Tone.MID)
 * AccentContour (ex : accentContour.RISING)
-
+* PlaceOfArticulation (ex: .PALATAL)
+* MannerOfArticulation (ex: .CLICK)
+* Voicing (ex: Voiceless) 
+* Mechanism (ex: Non-Pulmonic)
+* Sonorance (ex: Obstruent)
+* Type (ex: voyelle)
+* Modifier (ex : voiceless epiglottal fricativ)
