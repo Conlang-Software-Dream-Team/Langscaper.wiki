@@ -8,4 +8,4 @@
 * Romanization button : toggle to romanization or IPA notation inside the grid
 * Other buttons to display : rarity, not recommanded according to phonotactics, etc...
 * Left-click on a phonem : play sound
-* Right-click on a phonem : open caracterisation (diacritics, etc...)
+* Right-click on a phonem : open caracterisation (diacritics, suprasegmental, non-pulmonic etc...)
