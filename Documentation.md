@@ -20,3 +20,6 @@ The properties of a phonem are :
 * Sonorance (ex: Obstruent)
 * Type (ex: voyelle)
 * Modifier (ex : voiceless epiglottal fricativ)
+
+cf : 
+https://phoible.github.io/conventions/
