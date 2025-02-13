@@ -17,23 +17,11 @@ Phonemes can be modified with diacritics to represent features such as nasalizat
 
 For instance, the phoneme /a/ can become /ã/ with a nasalization diacritic, indicating a nasalized vowel sound.
 
-### Phonem data structure
+cf :[phoible](https://phoible.github.io/conventions/)
 
-The properties of a phoneme are : 
-* IPA (str)
-* Sound (Audio file)
-* Romanization (str)
-* Diacritic(ex : Diacritic.EJECTIVE)
-* Supra-segmental (ex: SupraSegmental.LONG)
-* Tone (ex : Tone.MID)
-* AccentContour (ex : accentContour.RISING)
-* PlaceOfArticulation (ex: .PALATAL)
-* MannerOfArticulation (ex: .CLICK)
-* Voicing (ex: Voiceless) 
-* Mechanism (ex: Non-Pulmonic)
-* Sonorance (ex: Obstruent)
-* Type (ex: voyelle)
-* Modifier (ex : voiceless epiglottal fricativ)
+A phonem can have several diacritics ?
 
-cf : 
-https://phoible.github.io/conventions/
+
+
+### Technical implementation
+
